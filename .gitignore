@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+CLAUDE.md
+ALGORITHMS_INFO.md
+TRAINING_DATA_INFO.md
+Evaluation_Framework_for_Algorithms_Segmenting.pdf
+evaluation methods.png
